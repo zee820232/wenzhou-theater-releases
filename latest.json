@@ -1,13 +1,13 @@
 {
-    "version":  "1.0.6",
+    "version":  "1.0.7",
     "min_version":  "1.0.0",
-    "pub_date":  "2026-12-02",
-    "notes":  "1. 升级按条计费模型（MAGI-2 ≤29s / MiniMax-H3 ≤14s）为「镜头边界智能装箱」：解决 4×16s=65s 无法合并浪费条数的问题，按【时间轴分镜】自然镜点精准压缩至理论最少条数（如 65s 4段→3段 20s+24s+21s、58s→2段 29s+29s），并自动重排 0-XXs 时间刻度与音效\n2. P4 编译完成时若当前为按条计费模型，自动触发镜头级装箱省钱",
-    "sha256":  "1791397a5463d65df8594cac3066bb683fbed6f69918ed8a14d3faea5f06193c",
-    "size":  18294784,
+    "pub_date":  "2026-12-03",
+    "notes":  "1. 顶栏新增独立「🐾 萌宠剧场」频道（自动隐藏带货与换装台），专攻抖音俊俊和朗朗风宠物家庭日常喜剧；2. 内置「独居男×狗×宠物猪（《大福、胖墩与陈默》）」一键建档样板（自动预装3角色、2套出租屋实景、捧逗关系与反差声纹）及12大高频母题弹药卡（一键直拍）；3. 新增 pet_comedy_skills 反尬编剧技能包（8大严肃错位引擎、150-210字短句、BGM骤停1秒静默气口、尾秒≤10字刀切、清零古早宠物烂梗与AI味）；4. 修复配音 IsVO 强制低语冲突并强化宠物闭嘴实拍防穿帮协议与动物写实生图兜底。",
+    "sha256":  "621d19cda31f6d22193990724f71f7861b6fd52a816685343c4e51dc309e37f6",
+    "size":  18403840,
     "urls":  [
-                 "https://ghfast.top/https://github.com/zee820232/wenzhou-theater-releases/releases/download/v1.0.6/wenzhou-theater-v1.0.6-win64.exe",
-                 "https://gh-proxy.com/https://github.com/zee820232/wenzhou-theater-releases/releases/download/v1.0.6/wenzhou-theater-v1.0.6-win64.exe",
-                 "https://github.com/zee820232/wenzhou-theater-releases/releases/download/v1.0.6/wenzhou-theater-v1.0.6-win64.exe"
+                 "https://ghfast.top/https://github.com/zee820232/wenzhou-theater-releases/releases/download/v1.0.7/wenzhou-theater-v1.0.7-win64.exe",
+                 "https://gh-proxy.com/https://github.com/zee820232/wenzhou-theater-releases/releases/download/v1.0.7/wenzhou-theater-v1.0.7-win64.exe",
+                 "https://github.com/zee820232/wenzhou-theater-releases/releases/download/v1.0.7/wenzhou-theater-v1.0.7-win64.exe"
              ]
 }
