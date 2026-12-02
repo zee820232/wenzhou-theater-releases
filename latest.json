@@ -1,13 +1,13 @@
 {
-    "version":  "1.0.2",
+    "version":  "1.0.3",
     "min_version":  "1.0.0",
     "pub_date":  "2026-12-02",
-    "notes":  "1. 启动即自动检测最新版本，发现更新立刻弹窗提示选择「现在更新并重启」或「稍后更新」\n2. 包含方案 A 朱红鎏金剧场印全同步图标、分镜/编剧独立模型与 P4 编译提速防断流",
-    "sha256":  "132cca2988c9b6cd8e5e2c0885e7fde0d86b614a05182eb50e6037b4418ed35a",
-    "size":  18455040,
+    "notes":  "1. 换回初版经典「朱红鎏金胶片印」图标，并 5 处全同步至 .exe 文件、窗口左上角标题栏、任务栏、托盘与网页 Favicon",
+    "sha256":  "221da0a9dea8067823453e21c7d97cea2e9a002acdea225ce5031e9b98767651",
+    "size":  18037760,
     "urls":  [
-                 "https://ghfast.top/https://github.com/zee820232/wenzhou-theater-releases/releases/download/v1.0.2/wenzhou-theater-v1.0.2-win64.exe",
-                 "https://gh-proxy.com/https://github.com/zee820232/wenzhou-theater-releases/releases/download/v1.0.2/wenzhou-theater-v1.0.2-win64.exe",
-                 "https://github.com/zee820232/wenzhou-theater-releases/releases/download/v1.0.2/wenzhou-theater-v1.0.2-win64.exe"
+                 "https://ghfast.top/https://github.com/zee820232/wenzhou-theater-releases/releases/download/v1.0.3/wenzhou-theater-v1.0.3-win64.exe",
+                 "https://gh-proxy.com/https://github.com/zee820232/wenzhou-theater-releases/releases/download/v1.0.3/wenzhou-theater-v1.0.3-win64.exe",
+                 "https://github.com/zee820232/wenzhou-theater-releases/releases/download/v1.0.3/wenzhou-theater-v1.0.3-win64.exe"
              ]
 }
