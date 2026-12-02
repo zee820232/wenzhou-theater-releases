@@ -1,13 +1,13 @@
 {
-    "version":  "1.0.7",
+    "version":  "1.0.8",
     "min_version":  "1.0.0",
     "pub_date":  "2026-12-03",
-    "notes":  "1. 顶栏新增独立「🐾 萌宠剧场」频道（自动隐藏带货与换装台），专攻抖音俊俊和朗朗风宠物家庭日常喜剧；2. 内置「独居男×狗×宠物猪（《大福、胖墩与陈默》）」一键建档样板（自动预装3角色、2套出租屋实景、捧逗关系与反差声纹）及12大高频母题弹药卡（一键直拍）；3. 新增 pet_comedy_skills 反尬编剧技能包（8大严肃错位引擎、150-210字短句、BGM骤停1秒静默气口、尾秒≤10字刀切、清零古早宠物烂梗与AI味）；4. 修复配音 IsVO 强制低语冲突并强化宠物闭嘴实拍防穿帮协议与动物写实生图兜底。",
-    "sha256":  "621d19cda31f6d22193990724f71f7861b6fd52a816685343c4e51dc309e37f6",
-    "size":  18403840,
+    "notes":  "1. 萌宠剧场 10x 深度升级：新增 12 套中日韩萌宠喜剧核心机芯（pet_story_engines.go），支持引擎级世界观锁定与动态时长字数预算；\n2. 编剧与二审润色升级：新增感官优先动物逻辑、三种「間（静默留白）」节奏、岩合光昭 15-35cm 宠物低机位/监控视角、闭嘴微表演词库及大厂黑话/AI 僵硬味拦截；\n3. 新增 20 张中日韩萌宠行为雷达弹药卡（/api/trends/pet-lore），支持昼夜节律推荐、AI 行为怪癖拆解与自定义卡片持久化；\n4. 新增 6 套多物种固定班底一键样板（涵盖狗×猪×独居男等）、PetSharePod 综艺/社交钩子工作台，以及 P1 [花字] 与 P3/P45/P4 纯画面物理隔离。",
+    "sha256":  "24be645f1bf1645482346859c1c05e9471cb3da6e8364917d05210e278396240",
+    "size":  18644480,
     "urls":  [
-                 "https://ghfast.top/https://github.com/zee820232/wenzhou-theater-releases/releases/download/v1.0.7/wenzhou-theater-v1.0.7-win64.exe",
-                 "https://gh-proxy.com/https://github.com/zee820232/wenzhou-theater-releases/releases/download/v1.0.7/wenzhou-theater-v1.0.7-win64.exe",
-                 "https://github.com/zee820232/wenzhou-theater-releases/releases/download/v1.0.7/wenzhou-theater-v1.0.7-win64.exe"
+                 "https://ghfast.top/https://github.com/zee820232/wenzhou-theater-releases/releases/download/v1.0.8/wenzhou-theater-v1.0.8-win64.exe",
+                 "https://gh-proxy.com/https://github.com/zee820232/wenzhou-theater-releases/releases/download/v1.0.8/wenzhou-theater-v1.0.8-win64.exe",
+                 "https://github.com/zee820232/wenzhou-theater-releases/releases/download/v1.0.8/wenzhou-theater-v1.0.8-win64.exe"
              ]
 }
