@@ -1,13 +1,13 @@
 {
-    "version":  "1.0.4",
+    "version":  "1.0.5",
     "min_version":  "1.0.0",
     "pub_date":  "2026-12-02",
-    "notes":  "1. 新增「手动平台生视频模式」：支持一键导出已解析参考图清单、本地素材暂存文件夹与 FFprobe 规范自检回填\n2. 全量通过后端单测、前端构建、零中转域名泄露门禁与启动冒烟校验",
-    "sha256":  "ff2fc6076524b7ea38836b1b4e2fc5ea78d66458c790f75012696c65b87d5d7b",
-    "size":  18107392,
+    "notes":  "1. 修复银发剧场 6:7 画幅提交 Seedance 报错「不支持的视频比例」：API 自动映射为 3:4（必要时自动兜底 9:16），剪映仍保持 6:7 满屏大字画幅\n2. 修复多张高清参考图提交 /v1/videos 触发 EOF 断流：自动压缩大图为轻量高清 JPEG（体积缩小 15 倍）并新增 EOF 断流新连接自动重试",
+    "sha256":  "61b93fd6ead929a0bb0779fac21382e3bc77033ba93ec5212a9842bc622b20fc",
+    "size":  18270208,
     "urls":  [
-                 "https://ghfast.top/https://github.com/zee820232/wenzhou-theater-releases/releases/download/v1.0.4/wenzhou-theater-v1.0.4-win64.exe",
-                 "https://gh-proxy.com/https://github.com/zee820232/wenzhou-theater-releases/releases/download/v1.0.4/wenzhou-theater-v1.0.4-win64.exe",
-                 "https://github.com/zee820232/wenzhou-theater-releases/releases/download/v1.0.4/wenzhou-theater-v1.0.4-win64.exe"
+                 "https://ghfast.top/https://github.com/zee820232/wenzhou-theater-releases/releases/download/v1.0.5/wenzhou-theater-v1.0.5-win64.exe",
+                 "https://gh-proxy.com/https://github.com/zee820232/wenzhou-theater-releases/releases/download/v1.0.5/wenzhou-theater-v1.0.5-win64.exe",
+                 "https://github.com/zee820232/wenzhou-theater-releases/releases/download/v1.0.5/wenzhou-theater-v1.0.5-win64.exe"
              ]
 }
