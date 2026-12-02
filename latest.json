@@ -1,13 +1,13 @@
 {
-    "version":  "1.0.3",
+    "version":  "1.0.4",
     "min_version":  "1.0.0",
     "pub_date":  "2026-12-02",
-    "notes":  "1. 换回初版经典「朱红鎏金胶片印」图标，并 5 处全同步至 .exe 文件、窗口左上角标题栏、任务栏、托盘与网页 Favicon",
-    "sha256":  "221da0a9dea8067823453e21c7d97cea2e9a002acdea225ce5031e9b98767651",
-    "size":  18037760,
+    "notes":  "1. 新增「手动平台生视频模式」：支持一键导出已解析参考图清单、本地素材暂存文件夹与 FFprobe 规范自检回填\n2. 全量通过后端单测、前端构建、零中转域名泄露门禁与启动冒烟校验",
+    "sha256":  "ff2fc6076524b7ea38836b1b4e2fc5ea78d66458c790f75012696c65b87d5d7b",
+    "size":  18107392,
     "urls":  [
-                 "https://ghfast.top/https://github.com/zee820232/wenzhou-theater-releases/releases/download/v1.0.3/wenzhou-theater-v1.0.3-win64.exe",
-                 "https://gh-proxy.com/https://github.com/zee820232/wenzhou-theater-releases/releases/download/v1.0.3/wenzhou-theater-v1.0.3-win64.exe",
-                 "https://github.com/zee820232/wenzhou-theater-releases/releases/download/v1.0.3/wenzhou-theater-v1.0.3-win64.exe"
+                 "https://ghfast.top/https://github.com/zee820232/wenzhou-theater-releases/releases/download/v1.0.4/wenzhou-theater-v1.0.4-win64.exe",
+                 "https://gh-proxy.com/https://github.com/zee820232/wenzhou-theater-releases/releases/download/v1.0.4/wenzhou-theater-v1.0.4-win64.exe",
+                 "https://github.com/zee820232/wenzhou-theater-releases/releases/download/v1.0.4/wenzhou-theater-v1.0.4-win64.exe"
              ]
 }
