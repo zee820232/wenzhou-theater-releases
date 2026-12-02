@@ -1,13 +1,13 @@
 {
-    "version":  "1.0.5",
+    "version":  "1.0.6",
     "min_version":  "1.0.0",
     "pub_date":  "2026-12-02",
-    "notes":  "1. 修复银发剧场 6:7 画幅提交 Seedance 报错「不支持的视频比例」：API 自动映射为 3:4（必要时自动兜底 9:16），剪映仍保持 6:7 满屏大字画幅\n2. 修复多张高清参考图提交 /v1/videos 触发 EOF 断流：自动压缩大图为轻量高清 JPEG（体积缩小 15 倍）并新增 EOF 断流新连接自动重试",
-    "sha256":  "61b93fd6ead929a0bb0779fac21382e3bc77033ba93ec5212a9842bc622b20fc",
-    "size":  18270208,
+    "notes":  "1. 升级按条计费模型（MAGI-2 ≤29s / MiniMax-H3 ≤14s）为「镜头边界智能装箱」：解决 4×16s=65s 无法合并浪费条数的问题，按【时间轴分镜】自然镜点精准压缩至理论最少条数（如 65s 4段→3段 20s+24s+21s、58s→2段 29s+29s），并自动重排 0-XXs 时间刻度与音效\n2. P4 编译完成时若当前为按条计费模型，自动触发镜头级装箱省钱",
+    "sha256":  "1791397a5463d65df8594cac3066bb683fbed6f69918ed8a14d3faea5f06193c",
+    "size":  18294784,
     "urls":  [
-                 "https://ghfast.top/https://github.com/zee820232/wenzhou-theater-releases/releases/download/v1.0.5/wenzhou-theater-v1.0.5-win64.exe",
-                 "https://gh-proxy.com/https://github.com/zee820232/wenzhou-theater-releases/releases/download/v1.0.5/wenzhou-theater-v1.0.5-win64.exe",
-                 "https://github.com/zee820232/wenzhou-theater-releases/releases/download/v1.0.5/wenzhou-theater-v1.0.5-win64.exe"
+                 "https://ghfast.top/https://github.com/zee820232/wenzhou-theater-releases/releases/download/v1.0.6/wenzhou-theater-v1.0.6-win64.exe",
+                 "https://gh-proxy.com/https://github.com/zee820232/wenzhou-theater-releases/releases/download/v1.0.6/wenzhou-theater-v1.0.6-win64.exe",
+                 "https://github.com/zee820232/wenzhou-theater-releases/releases/download/v1.0.6/wenzhou-theater-v1.0.6-win64.exe"
              ]
 }
