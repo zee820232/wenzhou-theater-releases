@@ -1,13 +1,13 @@
 {
-    "version":  "1.0.8",
+    "version":  "1.0.9",
     "min_version":  "1.0.0",
     "pub_date":  "2026-12-03",
-    "notes":  "1. 萌宠剧场 10x 深度升级：新增 12 套中日韩萌宠喜剧核心机芯（pet_story_engines.go），支持引擎级世界观锁定与动态时长字数预算；\n2. 编剧与二审润色升级：新增感官优先动物逻辑、三种「間（静默留白）」节奏、岩合光昭 15-35cm 宠物低机位/监控视角、闭嘴微表演词库及大厂黑话/AI 僵硬味拦截；\n3. 新增 20 张中日韩萌宠行为雷达弹药卡（/api/trends/pet-lore），支持昼夜节律推荐、AI 行为怪癖拆解与自定义卡片持久化；\n4. 新增 6 套多物种固定班底一键样板（涵盖狗×猪×独居男等）、PetSharePod 综艺/社交钩子工作台，以及 P1 [花字] 与 P3/P45/P4 纯画面物理隔离。",
-    "sha256":  "24be645f1bf1645482346859c1c05e9471cb3da6e8364917d05210e278396240",
-    "size":  18644480,
+    "notes":  "1. 软件启动强制检测更新：每次打开软件自动弹窗连接云端实时检测（防 CDN 缓存穿透），已是最新版自动静默关闭，发现新版立即弹出高对比度朱砂金强提醒弹窗；\n2. 弹窗体验重磅升级：深色毛玻璃遮罩 + 朱砂金渐变头部 + 大号版本对比徽章（当前→最新）+ 防误点空白关闭，点击「暂不更新」后顶部仍保留醒目常驻通栏升级提醒条；\n3. 后台每 15 分钟自动复检新版本，长时间打开软件也能第一时间收到升级弹窗。",
+    "sha256":  "23ca9f2b911352a60d0161f5cd287c8b04e5abfcc6fd0f44d284aa390995b9dc",
+    "size":  18655744,
     "urls":  [
-                 "https://ghfast.top/https://github.com/zee820232/wenzhou-theater-releases/releases/download/v1.0.8/wenzhou-theater-v1.0.8-win64.exe",
-                 "https://gh-proxy.com/https://github.com/zee820232/wenzhou-theater-releases/releases/download/v1.0.8/wenzhou-theater-v1.0.8-win64.exe",
-                 "https://github.com/zee820232/wenzhou-theater-releases/releases/download/v1.0.8/wenzhou-theater-v1.0.8-win64.exe"
+                 "https://ghfast.top/https://github.com/zee820232/wenzhou-theater-releases/releases/download/v1.0.9/wenzhou-theater-v1.0.9-win64.exe",
+                 "https://gh-proxy.com/https://github.com/zee820232/wenzhou-theater-releases/releases/download/v1.0.9/wenzhou-theater-v1.0.9-win64.exe",
+                 "https://github.com/zee820232/wenzhou-theater-releases/releases/download/v1.0.9/wenzhou-theater-v1.0.9-win64.exe"
              ]
 }
