@@ -1,0 +1,13 @@
+{
+    "version":  "1.0.0",
+    "min_version":  "1.0.0",
+    "pub_date":  "2026-12-02",
+    "notes":  "1. 温州剧场 v1.0.0 正式上线（支持抖音爆梗带货与微信视频号银发剧场双模式）\n2. 内置 6:7 大字剪映草稿导出、0.9x 长辈声纹配音与 AI 一键出片\n3. 支持应用内一键在线热更新，后续升级无需重下安装包",
+    "sha256":  "987b1d1b760375b841c841b6bcbbc88ec49417bc2a136120f5c82f2c0c2caa12",
+    "size":  18011648,
+    "urls":  [
+                 "https://ghfast.top/https://github.com/zee820232/wenzhou-theater-releases/releases/download/v1.0.0/wenzhou-theater-v1.0.0-win64.exe",
+                 "https://gh-proxy.com/https://github.com/zee820232/wenzhou-theater-releases/releases/download/v1.0.0/wenzhou-theater-v1.0.0-win64.exe",
+                 "https://github.com/zee820232/wenzhou-theater-releases/releases/download/v1.0.0/wenzhou-theater-v1.0.0-win64.exe"
+             ]
+}
