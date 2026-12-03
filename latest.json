@@ -1,13 +1,13 @@
 {
-    "version":  "1.0.11",
+    "version":  "1.0.12",
     "min_version":  "1.0.0",
     "pub_date":  "2026-12-03",
-    "notes":  "1. 修复 MAGI-2 / MiniMax-H3 提交参考图偶发报错「参考图1 链接无法访问，请换成公网可直接下载的链接」：移除 TLS 握手异常的 h.uguu.se 首选图床，升级为全球 Cloudflare CDN（freeimage.host → iili.io）与直连图床（pomf2.lain.la）双主力节点；\n2. 新增参考图上传前自动压图（\u003e350KB 大 PNG 压缩为 ≤1280px 清晰 JPEG ~150KB，上传与远端拉图提速 15 倍）与上传后自动 HEAD 可达性验活，杜绝死链/HTML 页进入提交队列；\n3. 若远端视频引擎仍提示参考图不可访问，后台自动清缓存并无缝切换备用图床重传重试一次。",
-    "sha256":  "7c7aeb992c208bcdaba3ae574f2a8765f8b81c24c455505c22aed93e4dc19224",
-    "size":  18664960,
+    "notes":  "1. 全面接入 Seedance 2.5 多模态导演层与槽位编译器：自动对齐 @图片/@音频/@视频 槽位与 1 对 1 素材，支持静音留配音（silent_for_tts）与原生音轨（native_audio）双模式，并新增即梦 2.5（jimeng_25）手动生视频清单预设；\n2. 升级三通道 Seedance 2.5 提示词规则与确定性校验器：自动校验时间轴连续性、槽位引用、时长与语言规范，同时扩展网关支持音视频多模态参考文件的 MIME 识别与 HTTPS 自动上传，并修复分镜重排切片/元数据合并/时间戳归零问题；\n3. 新增保留环境音（Foley）的 FFmpeg 侧链闪避混音、P45 多宫格分镜图生成（@图片 1）、局部视频片段返工编辑流程，以及 Seedance 2.5 预览与可视槽位工作台界面。",
+    "sha256":  "b98302337812dfb4567f865c9f085c152dbf2fad1b1494154aa0d338d1ad0f77",
+    "size":  19081216,
     "urls":  [
-                 "https://ghfast.top/https://github.com/zee820232/wenzhou-theater-releases/releases/download/v1.0.11/wenzhou-theater-v1.0.11-win64.exe",
-                 "https://gh-proxy.com/https://github.com/zee820232/wenzhou-theater-releases/releases/download/v1.0.11/wenzhou-theater-v1.0.11-win64.exe",
-                 "https://github.com/zee820232/wenzhou-theater-releases/releases/download/v1.0.11/wenzhou-theater-v1.0.11-win64.exe"
+                 "https://ghfast.top/https://github.com/zee820232/wenzhou-theater-releases/releases/download/v1.0.12/wenzhou-theater-v1.0.12-win64.exe",
+                 "https://gh-proxy.com/https://github.com/zee820232/wenzhou-theater-releases/releases/download/v1.0.12/wenzhou-theater-v1.0.12-win64.exe",
+                 "https://github.com/zee820232/wenzhou-theater-releases/releases/download/v1.0.12/wenzhou-theater-v1.0.12-win64.exe"
              ]
 }
