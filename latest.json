@@ -1,13 +1,13 @@
 {
-    "version":  "1.0.12",
+    "version":  "1.1.0",
     "min_version":  "1.0.0",
-    "pub_date":  "2026-12-03",
-    "notes":  "1. 全面接入 Seedance 2.5 多模态导演层与槽位编译器：自动对齐 @图片/@音频/@视频 槽位与 1 对 1 素材，支持静音留配音（silent_for_tts）与原生音轨（native_audio）双模式，并新增即梦 2.5（jimeng_25）手动生视频清单预设；\n2. 升级三通道 Seedance 2.5 提示词规则与确定性校验器：自动校验时间轴连续性、槽位引用、时长与语言规范，同时扩展网关支持音视频多模态参考文件的 MIME 识别与 HTTPS 自动上传，并修复分镜重排切片/元数据合并/时间戳归零问题；\n3. 新增保留环境音（Foley）的 FFmpeg 侧链闪避混音、P45 多宫格分镜图生成（@图片 1）、局部视频片段返工编辑流程，以及 Seedance 2.5 预览与可视槽位工作台界面。",
-    "sha256":  "b98302337812dfb4567f865c9f085c152dbf2fad1b1494154aa0d338d1ad0f77",
-    "size":  19081216,
+    "pub_date":  "2026-12-04",
+    "notes":  "1. 全新磁吸五泳道纸感创作画布与左侧常驻剧场资产架，支持双击节点滑出原有精修视图并一键切回经典分步\n2. 显式端口语义连线彻底解决全局换装穿帮，支持单段多抽选片(MediaTake)与A/B钩子分支共享后段视频\n3. 升级进程内导演副驾内核，支持画布实时补丁(canvas_patch)、行内Diff审批与算力扣费挂起确认\n4. 新增本地FFmpeg爆款视频拉片节点、四频道宫格切图、剪映独立花字轨与Flow插件网页素材直采",
+    "sha256":  "97e7e372c9b9a4f053552edb351f2309cc0516f6e484f6a66c44ba896d486b2e",
+    "size":  20397568,
     "urls":  [
-                 "https://ghfast.top/https://github.com/zee820232/wenzhou-theater-releases/releases/download/v1.0.12/wenzhou-theater-v1.0.12-win64.exe",
-                 "https://gh-proxy.com/https://github.com/zee820232/wenzhou-theater-releases/releases/download/v1.0.12/wenzhou-theater-v1.0.12-win64.exe",
-                 "https://github.com/zee820232/wenzhou-theater-releases/releases/download/v1.0.12/wenzhou-theater-v1.0.12-win64.exe"
+                 "https://ghfast.top/https://github.com/zee820232/wenzhou-theater-releases/releases/download/v1.1.0/wenzhou-theater-v1.1.0-win64.exe",
+                 "https://gh-proxy.com/https://github.com/zee820232/wenzhou-theater-releases/releases/download/v1.1.0/wenzhou-theater-v1.1.0-win64.exe",
+                 "https://github.com/zee820232/wenzhou-theater-releases/releases/download/v1.1.0/wenzhou-theater-v1.1.0-win64.exe"
              ]
 }
