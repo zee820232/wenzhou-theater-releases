@@ -1,13 +1,13 @@
 {
-    "version":  "1.0.9",
+    "version":  "1.0.10",
     "min_version":  "1.0.0",
     "pub_date":  "2026-12-03",
-    "notes":  "1. 软件启动强制检测更新：每次打开软件自动弹窗连接云端实时检测（防 CDN 缓存穿透），已是最新版自动静默关闭，发现新版立即弹出高对比度朱砂金强提醒弹窗；\n2. 弹窗体验重磅升级：深色毛玻璃遮罩 + 朱砂金渐变头部 + 大号版本对比徽章（当前→最新）+ 防误点空白关闭，点击「暂不更新」后顶部仍保留醒目常驻通栏升级提醒条；\n3. 后台每 15 分钟自动复检新版本，长时间打开软件也能第一时间收到升级弹窗。",
-    "sha256":  "23ca9f2b911352a60d0161f5cd287c8b04e5abfcc6fd0f44d284aa390995b9dc",
+    "notes":  "1. 开放桌面端「模型网关 → 语音配音通道」中的独立语音通道地址与豆包语音 2.0 密钥（UUID 或 AppID:Token）输入框，同时继续严格隐藏主算力中转地址；\n2. 后端 ClientMode 自动保留独立第三方 TTS（豆包语音 2.0 / MiniMax Speech / Fish Audio / 本地 CosyVoice）地址与密钥，选择豆包语音 2.0 时自动补全官方直连地址 https://openspeech.bytedance.com。",
+    "sha256":  "b0059e5fd01dcffdeb17ed1dc3b921eccbcb103192ab06bb065690244fb3549a",
     "size":  18655744,
     "urls":  [
-                 "https://ghfast.top/https://github.com/zee820232/wenzhou-theater-releases/releases/download/v1.0.9/wenzhou-theater-v1.0.9-win64.exe",
-                 "https://gh-proxy.com/https://github.com/zee820232/wenzhou-theater-releases/releases/download/v1.0.9/wenzhou-theater-v1.0.9-win64.exe",
-                 "https://github.com/zee820232/wenzhou-theater-releases/releases/download/v1.0.9/wenzhou-theater-v1.0.9-win64.exe"
+                 "https://ghfast.top/https://github.com/zee820232/wenzhou-theater-releases/releases/download/v1.0.10/wenzhou-theater-v1.0.10-win64.exe",
+                 "https://gh-proxy.com/https://github.com/zee820232/wenzhou-theater-releases/releases/download/v1.0.10/wenzhou-theater-v1.0.10-win64.exe",
+                 "https://github.com/zee820232/wenzhou-theater-releases/releases/download/v1.0.10/wenzhou-theater-v1.0.10-win64.exe"
              ]
 }
