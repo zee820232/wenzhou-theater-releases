@@ -1,13 +1,13 @@
 {
-    "version":  "1.0.10",
+    "version":  "1.0.11",
     "min_version":  "1.0.0",
     "pub_date":  "2026-12-03",
-    "notes":  "1. 开放桌面端「模型网关 → 语音配音通道」中的独立语音通道地址与豆包语音 2.0 密钥（UUID 或 AppID:Token）输入框，同时继续严格隐藏主算力中转地址；\n2. 后端 ClientMode 自动保留独立第三方 TTS（豆包语音 2.0 / MiniMax Speech / Fish Audio / 本地 CosyVoice）地址与密钥，选择豆包语音 2.0 时自动补全官方直连地址 https://openspeech.bytedance.com。",
-    "sha256":  "b0059e5fd01dcffdeb17ed1dc3b921eccbcb103192ab06bb065690244fb3549a",
-    "size":  18655744,
+    "notes":  "1. 修复 MAGI-2 / MiniMax-H3 提交参考图偶发报错「参考图1 链接无法访问，请换成公网可直接下载的链接」：移除 TLS 握手异常的 h.uguu.se 首选图床，升级为全球 Cloudflare CDN（freeimage.host → iili.io）与直连图床（pomf2.lain.la）双主力节点；\n2. 新增参考图上传前自动压图（\u003e350KB 大 PNG 压缩为 ≤1280px 清晰 JPEG ~150KB，上传与远端拉图提速 15 倍）与上传后自动 HEAD 可达性验活，杜绝死链/HTML 页进入提交队列；\n3. 若远端视频引擎仍提示参考图不可访问，后台自动清缓存并无缝切换备用图床重传重试一次。",
+    "sha256":  "7c7aeb992c208bcdaba3ae574f2a8765f8b81c24c455505c22aed93e4dc19224",
+    "size":  18664960,
     "urls":  [
-                 "https://ghfast.top/https://github.com/zee820232/wenzhou-theater-releases/releases/download/v1.0.10/wenzhou-theater-v1.0.10-win64.exe",
-                 "https://gh-proxy.com/https://github.com/zee820232/wenzhou-theater-releases/releases/download/v1.0.10/wenzhou-theater-v1.0.10-win64.exe",
-                 "https://github.com/zee820232/wenzhou-theater-releases/releases/download/v1.0.10/wenzhou-theater-v1.0.10-win64.exe"
+                 "https://ghfast.top/https://github.com/zee820232/wenzhou-theater-releases/releases/download/v1.0.11/wenzhou-theater-v1.0.11-win64.exe",
+                 "https://gh-proxy.com/https://github.com/zee820232/wenzhou-theater-releases/releases/download/v1.0.11/wenzhou-theater-v1.0.11-win64.exe",
+                 "https://github.com/zee820232/wenzhou-theater-releases/releases/download/v1.0.11/wenzhou-theater-v1.0.11-win64.exe"
              ]
 }
