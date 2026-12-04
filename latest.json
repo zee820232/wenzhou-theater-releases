@@ -1,13 +1,13 @@
 {
-    "version":  "1.1.0",
+    "version":  "1.2.0",
     "min_version":  "1.0.0",
     "pub_date":  "2026-12-04",
-    "notes":  "1. 全新磁吸五泳道纸感创作画布与左侧常驻剧场资产架，支持双击节点滑出原有精修视图并一键切回经典分步\n2. 显式端口语义连线彻底解决全局换装穿帮，支持单段多抽选片(MediaTake)与A/B钩子分支共享后段视频\n3. 升级进程内导演副驾内核，支持画布实时补丁(canvas_patch)、行内Diff审批与算力扣费挂起确认\n4. 新增本地FFmpeg爆款视频拉片节点、四频道宫格切图、剪映独立花字轨与Flow插件网页素材直采",
-    "sha256":  "97e7e372c9b9a4f053552edb351f2309cc0516f6e484f6a66c44ba896d486b2e",
-    "size":  20397568,
+    "notes":  "1. 存储层升级为纯 Go SQLite WAL 单库事务（自动兼容迁移历史剧场、单集、画布与会话数据）\n2. 副驾高算力扣费门禁引入数据库级原子占锁与失败自动回滚，杜绝并发双击重复扣费与取消分裂\n3. 新增热点读路径内存索引与深拷贝隔离缓存，大幅降低剧场、单集与画布读取延迟\n4. 后台任务升级为持久化状态机队列，支持异常重启自动恢复并修复取消回写与 OTA 更新状态竞态\n5. 前端工作台全面启用 React.lazy 按需分包与加载容错边界，主入口体积缩减 84% 且完整保留经典模式",
+    "sha256":  "cc28be8712520ee305e2b8f7a3baf12f81239be92d23e121d6d06b95e8edc860",
+    "size":  24412672,
     "urls":  [
-                 "https://ghfast.top/https://github.com/zee820232/wenzhou-theater-releases/releases/download/v1.1.0/wenzhou-theater-v1.1.0-win64.exe",
-                 "https://gh-proxy.com/https://github.com/zee820232/wenzhou-theater-releases/releases/download/v1.1.0/wenzhou-theater-v1.1.0-win64.exe",
-                 "https://github.com/zee820232/wenzhou-theater-releases/releases/download/v1.1.0/wenzhou-theater-v1.1.0-win64.exe"
+                 "https://ghfast.top/https://github.com/zee820232/wenzhou-theater-releases/releases/download/v1.2.0/wenzhou-theater-v1.2.0-win64.exe",
+                 "https://gh-proxy.com/https://github.com/zee820232/wenzhou-theater-releases/releases/download/v1.2.0/wenzhou-theater-v1.2.0-win64.exe",
+                 "https://github.com/zee820232/wenzhou-theater-releases/releases/download/v1.2.0/wenzhou-theater-v1.2.0-win64.exe"
              ]
 }
