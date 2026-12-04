@@ -1,13 +1,13 @@
 {
-    "version":  "1.4.0",
+    "version":  "1.5.0",
     "min_version":  "1.0.0",
     "pub_date":  "2026-12-04",
-    "notes":  "按方案 B 完成温州剧场极简静谧无限画布改版：精简 52px 顶栏为统一场景切换与高手工具折叠箱；默认收起左侧常驻抽屉、顶部双排悬浮条与底部粗剪带；新增新手空白态单焦点引导与底部居中单一命令胶囊；优化默认 100% 清晰双翼聚焦。",
-    "sha256":  "4edbbd57184f8a2224fe6065a157b40a56550e8a6d07690c3b8f570ba545ef89",
-    "size":  24982016,
+    "notes":  "默认回归经典分步主工作台（S1-S4 剧场设定与 E1-E6 单集生产流，平滑迁移老客户端缓存）；顶栏与边栏常驻展示全部 7 项高手工具（爆款拉片、自由试拍台、导演副驾、模型网关、后台任务、明暗主题、版本更新）；新增原生经典模式爆款拉片拆镜弹窗与免立项锁自由试拍台，保留无限画布为右上角可选次级入口。",
+    "sha256":  "35bcde64e5249379b9f387dee89e5bab61cca60059f3d9831cc9b08a83c25e24",
+    "size":  24997376,
     "urls":  [
-                 "https://ghfast.top/https://github.com/zee820232/wenzhou-theater-releases/releases/download/v1.4.0/wenzhou-theater-v1.4.0-win64.exe",
-                 "https://gh-proxy.com/https://github.com/zee820232/wenzhou-theater-releases/releases/download/v1.4.0/wenzhou-theater-v1.4.0-win64.exe",
-                 "https://github.com/zee820232/wenzhou-theater-releases/releases/download/v1.4.0/wenzhou-theater-v1.4.0-win64.exe"
+                 "https://ghfast.top/https://github.com/zee820232/wenzhou-theater-releases/releases/download/v1.5.0/wenzhou-theater-v1.5.0-win64.exe",
+                 "https://gh-proxy.com/https://github.com/zee820232/wenzhou-theater-releases/releases/download/v1.5.0/wenzhou-theater-v1.5.0-win64.exe",
+                 "https://github.com/zee820232/wenzhou-theater-releases/releases/download/v1.5.0/wenzhou-theater-v1.5.0-win64.exe"
              ]
 }
