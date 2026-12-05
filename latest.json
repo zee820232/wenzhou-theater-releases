@@ -1,13 +1,13 @@
 {
-    "version":  "1.5.0",
+    "version":  "1.5.1",
     "min_version":  "1.0.0",
-    "pub_date":  "2026-12-04",
-    "notes":  "默认回归经典分步主工作台（S1-S4 剧场设定与 E1-E6 单集生产流，平滑迁移老客户端缓存）；顶栏与边栏常驻展示全部 7 项高手工具（爆款拉片、自由试拍台、导演副驾、模型网关、后台任务、明暗主题、版本更新）；新增原生经典模式爆款拉片拆镜弹窗与免立项锁自由试拍台，保留无限画布为右上角可选次级入口。",
-    "sha256":  "35bcde64e5249379b9f387dee89e5bab61cca60059f3d9831cc9b08a83c25e24",
-    "size":  24997376,
+    "pub_date":  "2026-12-05",
+    "notes":  "1. 流式生成预览升级：全部 5 个 AI 流式卡片支持 60fps 逐字平滑书写、闪烁书写光标与自动吸底跟随，向上回看自动暂停并显示「跟随书写」一键回底按钮，运行中任务轮询提速至 500ms。2. 解除风格锁死 30 秒：修复选择「强气场反内耗 · 一秒变脸爽剧」等风格时静默覆盖 60 秒时长的问题，后端选题与剧本提示词按实际目标时长动态排拍，并在单集写剧本第 1 步新增目标时长下拉框实时同步标题与主按钮。",
+    "sha256":  "16242d3feb71de878ae18a061f296c5dae7a57832041437a3121fd0dc02ea0ce",
+    "size":  25004544,
     "urls":  [
-                 "https://ghfast.top/https://github.com/zee820232/wenzhou-theater-releases/releases/download/v1.5.0/wenzhou-theater-v1.5.0-win64.exe",
-                 "https://gh-proxy.com/https://github.com/zee820232/wenzhou-theater-releases/releases/download/v1.5.0/wenzhou-theater-v1.5.0-win64.exe",
-                 "https://github.com/zee820232/wenzhou-theater-releases/releases/download/v1.5.0/wenzhou-theater-v1.5.0-win64.exe"
+                 "https://ghfast.top/https://github.com/zee820232/wenzhou-theater-releases/releases/download/v1.5.1/wenzhou-theater-v1.5.1-win64.exe",
+                 "https://gh-proxy.com/https://github.com/zee820232/wenzhou-theater-releases/releases/download/v1.5.1/wenzhou-theater-v1.5.1-win64.exe",
+                 "https://github.com/zee820232/wenzhou-theater-releases/releases/download/v1.5.1/wenzhou-theater-v1.5.1-win64.exe"
              ]
 }
