@@ -1,13 +1,13 @@
 {
-    "version":  "1.5.1",
+    "version":  "1.5.2",
     "min_version":  "1.0.0",
     "pub_date":  "2026-12-05",
-    "notes":  "1. 流式生成预览升级：全部 5 个 AI 流式卡片支持 60fps 逐字平滑书写、闪烁书写光标与自动吸底跟随，向上回看自动暂停并显示「跟随书写」一键回底按钮，运行中任务轮询提速至 500ms。2. 解除风格锁死 30 秒：修复选择「强气场反内耗 · 一秒变脸爽剧」等风格时静默覆盖 60 秒时长的问题，后端选题与剧本提示词按实际目标时长动态排拍，并在单集写剧本第 1 步新增目标时长下拉框实时同步标题与主按钮。",
-    "sha256":  "16242d3feb71de878ae18a061f296c5dae7a57832041437a3121fd0dc02ea0ce",
-    "size":  25004544,
+    "notes":  "修复 Seedance 2.0 / 2.5 视频提交报错「参考素材须为公开 HTTPS 地址」：收到该 400 拒绝时自动将本地参考图片、音频、视频上传为公开 HTTPS 链接并无感重试，按网关地址缓存避免重复失败，并补齐参考素材下载失败自动轮换备用图床。",
+    "sha256":  "ac420030b5c9c3140531b30d22b787dd93e50b614a0bb45526390ac49a995a88",
+    "size":  25017344,
     "urls":  [
-                 "https://ghfast.top/https://github.com/zee820232/wenzhou-theater-releases/releases/download/v1.5.1/wenzhou-theater-v1.5.1-win64.exe",
-                 "https://gh-proxy.com/https://github.com/zee820232/wenzhou-theater-releases/releases/download/v1.5.1/wenzhou-theater-v1.5.1-win64.exe",
-                 "https://github.com/zee820232/wenzhou-theater-releases/releases/download/v1.5.1/wenzhou-theater-v1.5.1-win64.exe"
+                 "https://ghfast.top/https://github.com/zee820232/wenzhou-theater-releases/releases/download/v1.5.2/wenzhou-theater-v1.5.2-win64.exe",
+                 "https://gh-proxy.com/https://github.com/zee820232/wenzhou-theater-releases/releases/download/v1.5.2/wenzhou-theater-v1.5.2-win64.exe",
+                 "https://github.com/zee820232/wenzhou-theater-releases/releases/download/v1.5.2/wenzhou-theater-v1.5.2-win64.exe"
              ]
 }
