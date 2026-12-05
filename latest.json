@@ -1,13 +1,13 @@
 {
-    "version":  "1.5.2",
+    "version":  "1.5.3",
     "min_version":  "1.0.0",
     "pub_date":  "2026-12-05",
-    "notes":  "修复 Seedance 2.0 / 2.5 视频提交报错「参考素材须为公开 HTTPS 地址」：收到该 400 拒绝时自动将本地参考图片、音频、视频上传为公开 HTTPS 链接并无感重试，按网关地址缓存避免重复失败，并补齐参考素材下载失败自动轮换备用图床。",
-    "sha256":  "ac420030b5c9c3140531b30d22b787dd93e50b614a0bb45526390ac49a995a88",
-    "size":  25017344,
+    "notes":  "修复视频提交返回「该模型不支持首尾帧」400 报错：自动将 references 中的 first_frame / last_frame 降级为 reference_image（旧协议多图裁剪为单图）并无感重试，按网关与模型缓存避免重复报错，同时在未恢复的 HTTP 错误中追加脱敏模型与角色诊断信息。",
+    "sha256":  "6527fa135fb48ffa64cf0ef051a94c616499b95433cadec06d0f6a3c59d4fee8",
+    "size":  25026560,
     "urls":  [
-                 "https://ghfast.top/https://github.com/zee820232/wenzhou-theater-releases/releases/download/v1.5.2/wenzhou-theater-v1.5.2-win64.exe",
-                 "https://gh-proxy.com/https://github.com/zee820232/wenzhou-theater-releases/releases/download/v1.5.2/wenzhou-theater-v1.5.2-win64.exe",
-                 "https://github.com/zee820232/wenzhou-theater-releases/releases/download/v1.5.2/wenzhou-theater-v1.5.2-win64.exe"
+                 "https://ghfast.top/https://github.com/zee820232/wenzhou-theater-releases/releases/download/v1.5.3/wenzhou-theater-v1.5.3-win64.exe",
+                 "https://gh-proxy.com/https://github.com/zee820232/wenzhou-theater-releases/releases/download/v1.5.3/wenzhou-theater-v1.5.3-win64.exe",
+                 "https://github.com/zee820232/wenzhou-theater-releases/releases/download/v1.5.3/wenzhou-theater-v1.5.3-win64.exe"
              ]
 }
