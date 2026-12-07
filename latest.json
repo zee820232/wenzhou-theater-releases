@@ -1,13 +1,13 @@
 {
-    "version":  "1.5.3",
+    "version":  "1.6.0",
     "min_version":  "1.0.0",
-    "pub_date":  "2026-12-05",
-    "notes":  "修复视频提交返回「该模型不支持首尾帧」400 报错：自动将 references 中的 first_frame / last_frame 降级为 reference_image（旧协议多图裁剪为单图）并无感重试，按网关与模型缓存避免重复报错，同时在未恢复的 HTTP 错误中追加脱敏模型与角色诊断信息。",
-    "sha256":  "6527fa135fb48ffa64cf0ef051a94c616499b95433cadec06d0f6a3c59d4fee8",
-    "size":  25026560,
+    "pub_date":  "2026-12-07",
+    "notes":  "新增视频复刻独立模式（完整移植 rea-video 工作流：R1 逆向取证与四轨分轨、R2 逐镜复核记忆与高光慢放、R3 41模型能力地图与提示词门禁、R4 本地静图重建/网关直出/动作驱动/同步剧场、R5 帧级拼装对比/VIDEO.md/report.html/剪映多轨草稿导出）。",
+    "sha256":  "0be6d4f7845308fd24981fbe6ec01ed4506e80c3fda155a6904630bfa7699962",
+    "size":  27321856,
     "urls":  [
-                 "https://ghfast.top/https://github.com/zee820232/wenzhou-theater-releases/releases/download/v1.5.3/wenzhou-theater-v1.5.3-win64.exe",
-                 "https://gh-proxy.com/https://github.com/zee820232/wenzhou-theater-releases/releases/download/v1.5.3/wenzhou-theater-v1.5.3-win64.exe",
-                 "https://github.com/zee820232/wenzhou-theater-releases/releases/download/v1.5.3/wenzhou-theater-v1.5.3-win64.exe"
+                 "https://ghfast.top/https://github.com/zee820232/wenzhou-theater-releases/releases/download/v1.6.0/wenzhou-theater-v1.6.0-win64.exe",
+                 "https://gh-proxy.com/https://github.com/zee820232/wenzhou-theater-releases/releases/download/v1.6.0/wenzhou-theater-v1.6.0-win64.exe",
+                 "https://github.com/zee820232/wenzhou-theater-releases/releases/download/v1.6.0/wenzhou-theater-v1.6.0-win64.exe"
              ]
 }
